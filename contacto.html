@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | NubeAgente</title>
+  <meta name="description" content="Formulario de contacto de NubeAgente.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="border-bottom sticky-top bg-white">
+    <nav class="navbar navbar-expand-lg container py-2" aria-label="Navegación principal">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <img src="assets/img/logo-nubeagente.svg" alt="Logo NubeAgente" width="42" height="42">
+        <span>NubeAgente</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="soluciones.html">Soluciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="precios.html">Precios</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <section class="container">
+      <div class="row g-4">
+        <article class="col-lg-7">
+          <h1 class="fw-bold mb-3">Hablemos de tu proyecto de agentes IA</h1>
+          <p class="text-secondary">Completa el formulario y te contactaremos para una demo técnica.</p>
+
+          <form id="contactForm" class="needs-validation" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre completo</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" required minlength="3">
+                <div class="invalid-feedback">Ingresa un nombre válido (mínimo 3 caracteres).</div>
+              </div>
+              <div class="col-md-6">
+                <label for="empresa" class="form-label">Empresa</label>
+                <input type="text" class="form-control" id="empresa" name="empresa" required minlength="2">
+                <div class="invalid-feedback">Ingresa el nombre de tu empresa.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+                <div class="invalid-feedback">Ingresa un correo válido.</div>
+              </div>
+              <div class="col-md-6">
+                <label for="telefono" class="form-label">Teléfono</label>
+                <input type="tel" class="form-control" id="telefono" name="telefono" pattern="^[0-9+\\-\\s]{7,15}$" required>
+                <div class="invalid-feedback">Ingresa un teléfono válido.</div>
+              </div>
+              <div class="col-12">
+                <label for="mensaje" class="form-label">Cuéntanos tu necesidad</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required minlength="15"></textarea>
+                <div class="invalid-feedback">Describe tu necesidad con al menos 15 caracteres.</div>
+              </div>
+              <div class="col-12">
+                <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+              </div>
+            </div>
+          </form>
+
+          <div id="formAlert" class="alert alert-success mt-4 d-none" role="alert">
+            Gracias, tu solicitud fue recibida correctamente.
+          </div>
+        </article>
+        <aside class="col-lg-5">
+          <div class="card shadow-sm border-0">
+            <div class="card-body p-4">
+              <h2 class="h5">Canales de atención</h2>
+              <p class="mb-2"><strong>Email:</strong> ventas@nubeagente.ai</p>
+              <p class="mb-2"><strong>Horario:</strong> Lunes a Viernes, 8:00 a.m. - 6:00 p.m.</p>
+              <p class="mb-0"><strong>Ubicación:</strong> Ciudad de Panamá</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-top py-4 mt-4">
+    <div class="container d-md-flex justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; 2026 NubeAgente SaaS. Todos los derechos reservados.</p>
+      <small class="text-secondary">Proyecto académico - Desarrollo de Software VII</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

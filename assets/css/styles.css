@@ -1,0 +1,41 @@
+:root {
+  --brand: #3344ff;
+  --brand-dark: #1f2bbb;
+  --ink: #101428;
+}
+
+body {
+  color: var(--ink);
+}
+
+.hero-section {
+  background: linear-gradient(180deg, #f8faff 0%, #ffffff 100%);
+}
+
+.navbar-brand span {
+  letter-spacing: 0.2px;
+}
+
+.nav-link.active {
+  color: var(--brand) !important;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: var(--brand);
+  border-color: var(--brand);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--brand-dark);
+  border-color: var(--brand-dark);
+}
+
+.card {
+  border-radius: 0.9rem;
+}
+
+footer {
+  background: #fafbff;
+}
